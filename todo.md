@@ -1,0 +1,5 @@
+- [x] Review current resume page implementation and identify missing functionality
+- [x] Design desired tabbed layout using existing data objects
+- [x] Implement tab contents with ScrollArea/Tooltip as appropriate
+- [x] Verify motion and Tailwind classes integrate correctly
+- [x] Test component (lint/preview mentally) and mark tasks complete
