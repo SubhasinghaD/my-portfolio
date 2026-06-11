@@ -7,32 +7,61 @@ import { motion } from "framer-motion";
 const services = [
   {
     num: "01",
-    title: "Web Development",
+    title: "Data Science & Analytics",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipiscing elit. Eaque tenetur.",
+      "I use data to discover insights, build predictive models, and support smart, data-driven business decisions.",
     href: "",
   },
   {
     num: "02",
-    title: "UI/UX Design",
+    title: "Web Development",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipiscing elit. Eaque tenetur.",
+      "I build responsive, fast, and user-friendly websites using modern frameworks like React, Next.js, and Tailwind CSS — designed for performance and style.",
     href: "",
   },
   {
     num: "03",
-    title: "Logo Design",
+    title: "Software Development",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipiscing elit. Eaque tenetur.",
+      "I develop efficient, scalable, and customized software solutions that meet client needs and enhance productivity.",
     href: "",
   },
   {
     num: "04",
-    title: "SEO",
+    title: "Digital Business Marketing",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipiscing elit. Eaque tenetur.",
+      "I design and manage digital marketing strategies to grow brands online — using SEO, social media, and targeted advertising to reach the right audience.",
     href: "",
   },
+  {
+    num: "05",
+    title: "Business & Branding Consultation",
+    description:
+      "I help individuals and startups build a strong digital identity and grow their online presence effectively.",
+    href: "",
+  },
+  {
+    num: "06",
+    title: "Photography & Videography",
+    description:
+      "I capture moments and visuals that tell stories, evoke emotion, and reflect authenticity.",
+    href: "",
+  },
+  {
+    num: "07",
+    title: "Video Editing",
+    description:
+      "I edit professional videos with smooth transitions, effects, and storytelling to create engaging visual content.",
+    href: "",
+  },
+  {
+    num: "08",
+    title: "Graphic Design",
+    description:
+      "I create clean and creative designs — from logos to full branding systems — that help businesses stand out.",
+    href: "",
+  } 
+  
 ];
 
 const Page = () => {

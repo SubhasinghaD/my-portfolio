@@ -1,16 +1,21 @@
 "use client"
 
+import Image from "next/image"
 import { FaHtml5, FaCss3, FaJs, FaReact, FaFigma, FaNodeJs } from "react-icons/fa"
 import { SiTailwindcss, SiNextdotjs } from "react-icons/si"
+import {
+  SiAdobeaftereffects, SiAdobephotoshop, SiAdobepremierepro, SiAdobeillustrator, SiAdobelightroom, SiAnaconda,
+  SiArduino, SiBlender, SiDocker, SiFlutter, SiPython, SiCplusplus,
+} from "react-icons/si";
 
 const about = {
+  icon: '/assets/resume/about1.svg',
   title: "About Me",
-  description:
-    "I am a passionate web developer with experience in building dynamic and responsive websites. I love working with modern technologies and continuously improving my skills.",
+  description:"I’m a Computer Engineering student at the University of Ruhuna with a passion for technology, creativity, and innovation. My skills span data science, software and web development, graphic design, photography, video editing, and digital marketing. I love turning ideas into meaningful digital solutions that make an impact.",
   info: [
     { fieldName: "Name", fieldValue: "Dilanka Subhasingha" },
     { fieldName: "Phone", fieldValue: "(+94) 70 104 0021" },
-    { fieldName: "Experience", fieldValue: "5+ Years" },
+    { fieldName: "Experience", fieldValue: "1+ Years" },
     { fieldName: "Skype", fieldValue: "Dilanka Subhasingha" },
     { fieldName: "Nationality", fieldValue: "Sri Lankan" },
     { fieldName: "Email", fieldValue: "dilankasuresh06@gmail.com" },
@@ -20,46 +25,68 @@ const about = {
 };
 
 const experience = {
-  icon: '/assets/resume/badge.svg',
+  icon: '/assets/resume/badge1.svg',
   title: "My Experience",
-  description: "I have worked on various projects ranging from small business websites to large-scale web applications. My expertise lies in front-end development, but I also have experience with back-end technologies.",
+  description: "I have experience working on diverse projects including data analysis, web development, and creative design. I focus on building practical, visually appealing, and data-driven digital solutions.",
   items: [
-    { company: "Tech Solutions", position: "Data Scientist", duration: "Jan 2020 - Present" },
-    { company: "Web Disign Studio", position: "Front-End Developer", duration: "Summer 2018 - Dec 2019" },
-    { company: "E-commerce Startup", position: "Freelance Web Developer", duration: "2020 -2021" },
-    { company: "Tech Academy", position: "Teaching Assistant", duration: "2019 -2020" },
-    { company: "Digital Agency", position: "UI/UX Designer", duration: "2018 -2019" },
-    { company: "Software Development Firm", position: "Junior Developer", duration: "2017 -2018" },
+    { company: "Sunimal Studio", position: "Studio CEO", duration: "2024 3 months" },
+    { company: "DX Studio", position: "Multimedia Specialist", duration: "2022 -2023" },
+    { company: "Cargills Dairy Factory", position: "Production Supervisor", duration: "2022 3 months" },
+    { company: "Sri Lanka Expressways(RDA)", position: "Maintenance Supervisor", duration: "2020 - 2021" },
+    { company: "Malindu Dairy Pvt Ltd", position: "Production Worker", duration: "2017 - 2018" },
   ]
 };
 
 const education = {
   icon: '/assets/resume/cap.svg',
   title: "My Education",
-  description: " have worked on various projects ranging from small business websites to large-scale web applications. My expertise lies in front-end development, but I also have experience with back-end technologies.",
+  description: "I am currently pursuing a Bachelor’s degree in Computer Engineering at the University of Ruhuna, where I am developing strong skills in programming, data analysis, and system design.",
   items: [
-    { institution: "Online Course - Web Development", degree: "Full Stack Web Development", duration: "2023" },
-    { institution: "Codecademy", degree: "Front-End Engineer", duration: "2022" },
-    { institution: "Online Course", degree: "Programming Course", duration: "2020 - 2021" },
-    { institution: "Tech Institute", degree: "Certificate in Web Design", duration: "2019" },
-    { institution: "Design School", degree: "Diploma in Graphic Design", duration: "2016 - 2018" },
-    { institution: "Community College", degree: "Associate Degree in Computer Engineering", duration: "2014 - 2016" },
+    { institution: "University of Ruhuna", degree: "Associate Degree in Computer Engineering", duration: "2023 - 2027" },
+    { institution: "Online Course", degree: "Data Science & Artificial Intelligence", duration: "2025" },
+    { institution: "Online Course", degree: "Mathematics for Machine Learning", duration: "2025" },
+    { institution: "Online Course", degree: "Databases and SQL for Data Science", duration: "2025" },    
+    { institution: "Online Course", degree: "Meta Social Media Marketing", duration: "2025" },
+    { institution: "Youtube Course", degree: "Front-End Engineer", duration: "2024" },
+    { institution: "Online Course", degree: "Programming Course", duration: "2023 - 2024" },
+    { institution: "English Language Centre", degree: "Diploma in English", duration: "2022" },
+    
   ]
 };
 
 const skills = {
+  icon: '/assets/resume/skills1.svg',
   title: "My Skills",
-  description: "I possess a diverse set of skills that enable me to create efficient and user-friendly web applications. Here are some of my key skills:",
+  description: "I have a diverse skill set that bridges technology and creativity — from coding and data analysis to web development, graphic design, photography, video editing, and digital marketing that helps brands grow.",
   skillList: [
+    // 🧠 Programming & Development
+    { icon: <SiPython />, name: "Python", level: "Expert" },
+    { icon: <SiCplusplus />, name: "C++", level: "Advanced" },
+    { icon: <FaJs />, name: "JavaScript", level: "Expert" },
+    { icon: <FaNodeJs />, name: "Node.js", level: "Expert" },
+    { icon: <SiNextdotjs />, name: "Next.js", level: "Expert" },
+    { icon: <FaReact />, name: "React", level: "Expert" },
+    { icon: <SiFlutter />, name: "Flutter", level: "Intermediate" },
+    { icon: <SiArduino />, name: "Arduino", level: "Intermediate" },
+
+    // 🎨 Frontend & Design
     { icon: <FaHtml5 />, name: "HTML5", level: "Expert" },
     { icon: <FaCss3 />, name: "CSS3", level: "Expert" },
-    { icon: <FaJs />, name: "JavaScript", level: "Expert" },
-    { icon: <SiNextdotjs />, name: "Next.js", level: "Expert" },
     { icon: <SiTailwindcss />, name: "Tailwind CSS", level: "Expert" },
-    { icon: <FaNodeJs />, name: "Node.js", level: "Expert" },
     { icon: <FaFigma />, name: "Figma", level: "Expert" },
-    { icon: <FaReact />, name: "React", level: "Expert" },
-    
+
+    // 🧩 Data Science & Tools
+    { icon: <SiAnaconda />, name: "Anaconda", level: "Advanced" },
+    { icon: <SiDocker />, name: "Docker", level: "Intermediate" },
+
+    // 🎬 Creative & Media Tools
+    { icon: <SiAdobephotoshop />, name: "Photoshop", level: "Expert" },
+    { icon: <SiAdobeillustrator />, name: "Illustrator", level: "Advanced" },
+    { icon: <SiAdobepremierepro />, name: "Premiere Pro", level: "Expert" },
+    { icon: <SiAdobeaftereffects />, name: "After Effects", level: "Expert" },
+    { icon: <SiAdobelightroom />, name: "Lightroom", level: "Intermediate" },
+    { icon: <SiBlender />, name: "Blender", level: "Advanced" },
+
 
   ],
 };
@@ -93,6 +120,9 @@ const Resume = () => {
           <div className="min-h-[70vh] w-full">
             <TabsContent value="experience" className="w-full">
               <div className="flex flex-col gap-[30px] text-center xl:text-left">
+                <div className="mx-auto h-16 w-16 text-center xl:mx-0">
+                  <Image src={experience.icon} alt="Experience badge icon" width={64} height={64} className="h-16 w-16" />
+                </div>
                 <h3 className="text-4xl font-bold">{experience.title}</h3>
                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{experience.description}</p>
                 <ScrollArea className="h-[500px] w-full">
@@ -119,6 +149,9 @@ const Resume = () => {
 
             <TabsContent value="education" className="w-full">
               <div className="flex flex-col gap-[30px] text-center xl:text-left">
+                <div className="mx-auto h-16 w-16 text-center xl:mx-0">
+                  <Image src={education.icon} alt="Graduation cap icon" width={64} height={64} className="h-16 w-16" />
+                </div>
                 <h3 className="text-4xl font-bold">{education.title}</h3>
                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{education.description}</p>
                 <ScrollArea className="h-[500px] w-full">
@@ -141,33 +174,49 @@ const Resume = () => {
               </div>
             </TabsContent>
 
-            <TabsContent value="skills" className="w-full h-full ">
-              <div className="flex flex-col gap-[30px] ">
+            <TabsContent value="skills" className="w-full h-full">
+              <div className="flex flex-col gap-[30px]">
+                <div className="mx-auto h-16 w-16 text-center xl:mx-0">
+                  <Image src={skills.icon} alt="Skills section icon" width={64} height={64} className="h-16 w-16" />
+                </div>
+                {/* Title and description */}
                 <div className="flex flex-col gap-[30px] text-center xl:text-left">
                   <h3 className="text-4xl font-bold">{skills.title}</h3>
-                  <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{skills.description}</p>
+                  <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">
+                    {skills.description}
+                  </p>
                 </div>
-                <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 xl:gap-[30px] ">
-                  {skills.skillList.map((skill, index) => {
-                    return <li key={index}>
-                      <TooltipProvider delayDuration={100}>
-                        <Tooltip>
-                          <TooltipTrigger className="w-full h-[150px] bg-[#232329] rounded-xl flex justify-center items-center group">
-                            <div className="text-6xl group-hover:text-[#00ff99] transition-all duration-300">{skill.icon}</div>
-                          </TooltipTrigger>
-                          <TooltipContent>
-                            <p className="capitalize">{skill.name}</p>
-                          </TooltipContent>
-                        </Tooltip>
-                      </TooltipProvider>
-                    </li>;
-                  })}
-                </ul>
+
+                {/* Scrollable skill list */}
+                <ScrollArea className="h-[500px] w-full">
+                  <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 xl:gap-[30px]">
+                    {skills.skillList.map((skill, index) => (
+                      <li key={index}>
+                        <TooltipProvider delayDuration={100}>
+                          <Tooltip>
+                            <TooltipTrigger className="w-full h-[150px] bg-[#232329] rounded-xl flex justify-center items-center group">
+                              <div className="text-6xl group-hover:text-[#00ff99] transition-all duration-300">
+                                {skill.icon}
+                              </div>
+                            </TooltipTrigger>
+                            <TooltipContent>
+                              <p className="capitalize">{skill.name}</p>
+                            </TooltipContent>
+                          </Tooltip>
+                        </TooltipProvider>
+                      </li>
+                    ))}
+                  </ul>
+                </ScrollArea>
               </div>
             </TabsContent>
 
+
             <TabsContent value="about" className="w-full">
               <div className="flex flex-col gap-[30px] text-center xl:text-left">
+                <div className="mx-auto h-16 w-16 text-center xl:mx-0">
+                  <Image src={about.icon} alt="About section icon" width={64} height={64} className="h-16 w-16" />
+                </div>
                 <h3 className="text-4xl font-bold">{about.title}</h3>
                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{about.description}</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 xl:gap-6 max-w-[720px] mx-auto xl:mx-0">

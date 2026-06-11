@@ -4,8 +4,8 @@ import { Item } from "@radix-ui/react-select";
 import CountUp from "react-countup";
 
 const stats = [
-  { num: 5, title: "Years of Experience" },
-  { num: 26, title: "Projects Completed" },
+  { num: 1, title: "Years of Experience" },
+  { num: 12, title: "Projects Completed" },
   { num: 7, title: "Technologies mastered" },
   { num: 100, title: "Code Commits" },
 ];
